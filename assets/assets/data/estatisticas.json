@@ -1,0 +1,178 @@
+{
+    "estatisticas":{
+        "intervalos": {
+            "notas_possiveis": ["C", "D", "E", "F", "G", "A", "B"],
+            "acidentes_possiveis": ["bb", "b", "#", "x"],
+            "mostrar_tutorial": true,
+            "progresso": 0,
+            "2m": {
+                "bloqueado": false,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "2M": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "3m": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "3M": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "4J": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "4A": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "5d": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "5J": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "6m": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "6M": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "7m": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "7M": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            }
+        },
+        "acordes": {
+            "mostrar_tutorial": true,
+            "progresso": 0,
+            "Maior e menor": {
+                "bloqueado": false,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "Aumentado e Suspenso": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "Maior com 7M e 7": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "menor com 7M e 7": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "Diminuto e meio-diminuto": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            }
+        },
+        "escalas": {
+            "mostrar_tutorial": true,
+            "progresso": 0,
+            "Maior": {
+                "bloqueado": false,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "menor harmonica": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            },
+            "menor melodica": {
+                "bloqueado": true,
+                "medalha": 0,
+                "tempo_atual": 0,
+                "melhor_tempo": 0,
+                "pontuacao_atual": 0,
+                "melhor_pontuacao": 0
+            }
+        }
+    }
+}

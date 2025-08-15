@@ -1,0 +1,9 @@
+Escolha um intervalo. 
+Uma vez escolhido, você receberá 60 segundos para indicar qual nota, a partir de uma outra nota sorteada, representa o intervalo correspondente ao intervalo escolhido. Serao sorteadas 18 notas.
+
+Para desbloquear o próximo exercício, você deverá atingir, ao menos, uma medalha de prata no anterior.
+
+Medalhas:
+50% = Bronze
+70% = Prata
+90% = Ouro
